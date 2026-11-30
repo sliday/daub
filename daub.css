@@ -2175,6 +2175,8 @@ a:hover { color: var(--db-clay); }
 .db-h4 { font-size: 1rem; font-weight: 600; margin-bottom: var(--db-space-2); }
 
 .db-body { font-family: var(--db-font-body); font-size: 1rem; line-height: 1.6; overflow-wrap: anywhere; }
+/* Text tag="span": no typography of its own, only the wrap safety net. */
+.db-text { overflow-wrap: anywhere; }
 .db-body--sm { font-size: 0.875rem; }
 .db-body--xs { font-size: 0.75rem; }
 
@@ -2242,6 +2244,7 @@ a:hover { color: var(--db-clay); }
   line-height: 1.75;
   color: var(--db-charcoal);
   max-width: 65ch;
+  overflow-wrap: anywhere;
 }
 
 .db-prose > * + * { margin-top: 1.25em; }
