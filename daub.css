@@ -6305,10 +6305,12 @@ meter.db-meter::-moz-meter-bar {
 .db-otp {
   display: flex;
   gap: var(--db-space-2);
+  max-width: 100%;
 }
 
 .db-otp__input {
   width: 40px; height: 48px;
+  min-width: 0; /* shrink in a narrow column instead of spilling out of .db-otp */
   text-align: center;
   font-family: var(--db-font-ui);
   font-size: 1.25rem;
