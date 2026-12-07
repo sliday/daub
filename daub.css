@@ -2107,6 +2107,8 @@ a:hover { color: var(--db-clay); }
 
 /* Surfaces */
 .db-surface {
+  max-width: 100%;
+  min-width: 0;
   background-color: var(--db-cream);
   border-radius: var(--db-radius-2);
 }
