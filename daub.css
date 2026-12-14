@@ -3802,6 +3802,7 @@ a.db-card[href]:active {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--db-space-3);
   padding: var(--db-modal-padding);
   border-bottom: 1px solid var(--db-sand);
 }
@@ -3811,11 +3812,14 @@ a.db-card[href]:active {
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--db-ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .db-modal__close {
   width: 32px;
   height: 32px;
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -5027,6 +5031,7 @@ meter.db-meter::-moz-meter-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: var(--db-space-3);
   padding: var(--db-space-5);
   border-bottom: 1px solid var(--db-sand);
 }
@@ -5036,12 +5041,14 @@ meter.db-meter::-moz-meter-bar {
   font-size: 1.125rem;
   font-weight: 600;
   color: var(--db-ink);
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .db-sheet__body { padding: var(--db-space-5); }
 
 .db-sheet__close {
-  width: 32px; height: 32px;
+  width: 32px; height: 32px; flex-shrink: 0;
   display: flex; align-items: center; justify-content: center;
   border-radius: var(--db-radius-2);
   border: none;
