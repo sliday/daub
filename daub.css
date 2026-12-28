@@ -2565,7 +2565,7 @@ a:hover { color: var(--db-clay); }
   border: 1px solid transparent;
   box-shadow: none;
 }
-.db-btn--icon-danger  { color: var(--db-error); }
+.db-btn--icon-danger  { color: var(--db-error-text, var(--db-error)); }
 .db-btn--icon-success { color: var(--db-success); }
 .db-btn--icon-accent  { color: var(--db-terracotta); }
 @media (hover: hover) and (pointer: fine) {
